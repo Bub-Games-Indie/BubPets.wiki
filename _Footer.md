@@ -4,4 +4,4 @@ Things you need to know
 3. WEEDEATER IS NOT A BUG TOO IT IS WEEDEATER
 
 CURRENT BUGS
--In the early access versions the character does not show correctly.
+1. In the early access versions the character does not show correctly.
